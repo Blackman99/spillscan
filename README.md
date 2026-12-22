@@ -1,4 +1,6 @@
 # spillscan
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blackman99-spillscan-6f093e82/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blackman99-spillscan-6f093e82)
+
 
 **Tell you, in one command, which secrets already spilled into your local AI coding-agent session transcripts — and scrub them in place with a backup.**
 
